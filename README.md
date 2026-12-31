@@ -85,7 +85,7 @@ A platform designed to help BCA students access academic resources and learning 
 <h3 align="center">🎓 BCA Nepal</h3>
 
 <a href="https://www.youtube.com/@bcanepall">
-<img src="https://image.thum.io/get/width/1000/crop/650/https://www.youtube.com/@bcanepall" width="100%" alt="BCA Nepal YouTube channel preview"/>
+<img src="./assets/bcanepal-banner.webp" width="100%" alt="BCA Nepal YouTube channel preview"/>
 </a>
 
 <p align="center">
