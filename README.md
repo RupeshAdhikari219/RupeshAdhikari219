@@ -63,34 +63,40 @@ Building, learning and exploring technology one project at a time.
 <tr>
 <td width="50%" valign="top">
 
-<h3>📚 OurBCA</h3>
+<h3 align="center">📚 OurBCA</h3>
 
-A student-focused platform providing BCA academic resources and learning materials.
+<a href="https://ourbca.vercel.app/">
+<img src="https://image.thum.io/get/width/1000/crop/650/https://ourbca.vercel.app/" width="100%" alt="OurBCA website preview"/>
+</a>
 
-**What it offers**
-- BCA study resources
-- Academic learning materials
-- Student-focused platform
+<p align="center">
+A platform designed to help BCA students access academic resources and learning materials.
+</p>
 
+<p align="center">
 <a href="https://ourbca.vercel.app/">
 <img src="https://img.shields.io/badge/EXPLORE_OURBCA-173B57?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎓 BCA Nepal</h3>
+<h3 align="center">🎓 BCA Nepal</h3>
 
-An educational content platform helping BCA students learn and prepare for their academic journey.
-
-**What it offers**
-- BCA tutorials
-- Programming lessons
-- Academic videos
-
-<a href="https://youtube.com/@bcanepall">
-<img src="https://img.shields.io/badge/WATCH_ON_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+<a href="https://www.youtube.com/@bcanepall">
+<img src="https://image.thum.io/get/width/1000/crop/650/https://www.youtube.com/@bcanepall" width="100%" alt="BCA Nepal YouTube channel preview"/>
 </a>
+
+<p align="center">
+Educational videos, programming tutorials and academic resources for BCA students.
+</p>
+
+<p align="center">
+<a href="https://www.youtube.com/@bcanepall">
+<img src="https://img.shields.io/badge/VISIT_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+</p>
 
 </td>
 </tr>
@@ -98,38 +104,3 @@ An educational content platform helping BCA students learn and prepare for their
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-
-
-
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=RupeshAdhikari219&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RupeshAdhikari219&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-**Keep Learning · Keep Building · Keep Growing**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173B57,50:3977A8,100:7BC6E8&height=100&section=footer" width="100%" />
-
-</div>
