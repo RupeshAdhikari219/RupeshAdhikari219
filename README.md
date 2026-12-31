@@ -66,7 +66,7 @@ Building, learning and exploring technology one project at a time.
 <h3 align="center">📚 OurBCA</h3>
 
 <a href="https://ourbca.vercel.app/">
-<img src="./assets/ourbca-banner.webp" width="100%" alt="OurBCA website preview"/>
+<img src="./assets/ourbca-preview.png" width="100%" alt="OurBCA website preview"/>
 </a>
 
 <p align="center">
@@ -85,7 +85,7 @@ A platform designed to help BCA students access academic resources and learning 
 <h3 align="center">🎓 BCA Nepal</h3>
 
 <a href="https://www.youtube.com/@bcanepall">
-<img src="./assets/bcanepal-banner.webp" width="100%" alt="BCA Nepal YouTube channel preview"/>
+<img src="./assets/bcanepal-preview.png" width="100%" alt="BCA Nepal YouTube channel preview"/>
 </a>
 
 <p align="center">
