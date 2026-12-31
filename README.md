@@ -66,7 +66,7 @@ Building, learning and exploring technology one project at a time.
 <h3 align="center">📚 OurBCA</h3>
 
 <a href="https://ourbca.vercel.app/">
-<img src="https://image.thum.io/get/width/1000/crop/650/https://ourbca.vercel.app/" width="100%" alt="OurBCA website preview"/>
+<img src="./assets/ourbca-banner.webp" width="100%" alt="OurBCA website preview"/>
 </a>
 
 <p align="center">
