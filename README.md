@@ -61,21 +61,27 @@ Building, learning and exploring technology one project at a time.
 
 <div align="center">
 
-<a href="https://github.com/RupeshAdhikari219/RupeshPortfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RupeshAdhikari219&repo=RupeshPortfolio&theme=tokyonight&hide_border=true" />
+<a href="https://ourbca.vercel.app/">
+<img src="https://img.shields.io/badge/OurBCA-Visit%20Platform-173B57?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="https://github.com/RupeshAdhikari219/BCA-C-Programming-BCA102">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RupeshAdhikari219&repo=BCA-C-Programming-BCA102&theme=tokyonight&hide_border=true" />
+### 📚 OurBCA
+
+A platform built to help BCA students access academic resources and learning materials.
+
+<a href="https://ourbca.vercel.app/">🌐 Explore OurBCA</a>
+
+<br/><br/>
+
+<a href="https://youtube.com/@bcanepall">
+<img src="https://img.shields.io/badge/BCA%20Nepal-Visit%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 
-<a href="https://github.com/RupeshAdhikari219/OOP-in-Java-BCA-2nd-SEM">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RupeshAdhikari219&repo=OOP-in-Java-BCA-2nd-SEM&theme=tokyonight&hide_border=true" />
-</a>
+### 🎓 BCA Nepal
 
-<a href="https://github.com/RupeshAdhikari219/BCA-OOP-in-JAVA-BCA153">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=RupeshAdhikari219&repo=BCA-OOP-in-JAVA-BCA153&theme=tokyonight&hide_border=true" />
-</a>
+An educational YouTube channel sharing BCA learning resources, programming tutorials and academic content for students.
+
+<a href="https://youtube.com/@bcanepall">▶ Visit BCA Nepal on YouTube</a>
 
 </div>
 
