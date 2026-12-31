@@ -1,11 +1,10 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:173B57,50:3977A8,100:7BC6E8&height=200&section=header&text=Rupesh%20Adhikari&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20BCA%20Student%20%7C%20Tech%20Creator&descAlignY=60&descSize=17" width="100%" />
 
-### 👋 Hello, I'm Rupesh Adhikari
+# Hey, I'm Rupesh Adhikari 👋
 
-**BCA Student | Web Developer | Tech Content Creator**
+### BCA Student | Web Developer | Tech Content Creator
 
 Building, learning and exploring technology one project at a time.
 
@@ -19,23 +18,21 @@ Building, learning and exploring technology one project at a time.
 
 ## 🙋‍♂️ About Me
 
-- 🎓 Studying **Bachelor of Computer Applications (BCA)** at Tribhuvan University, Nepal.
+- 🎓 BCA student at Tribhuvan University, Nepal.
 - 💻 Interested in web development and software development.
-- 🌱 Currently improving my skills in JavaScript and modern web technologies.
-- 📚 Creating educational content through **BCA Nepal**.
-- 🎨 Interested in UI/UX design and building useful digital experiences.
-- 🚀 Learning by building practical projects and exploring new technologies.
+- 🌱 Currently improving my JavaScript and modern web development skills.
+- 📚 Creating educational content through BCA Nepal.
+- 🎨 Interested in UI/UX design.
+- 🚀 Learning by building practical projects.
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="https://rupeshadhikari.info.np/"><img src="https://img.shields.io/badge/Website-173B57?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://youtube.com/@bcanepall"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<a href="https://www.instagram.com/bca_nepal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:rupeshadhaa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+[![Website](https://img.shields.io/badge/Website-173B57?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rupeshadhikari.info.np/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@bcanepall)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bca_nepal/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rupeshadhaa@gmail.com)
 
 ---
 
@@ -119,4 +116,3 @@ Building, learning and exploring technology one project at a time.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:173B57,50:3977A8,100:7BC6E8&height=100&section=footer" width="100%" />
 
 </div>
-```
