@@ -59,31 +59,42 @@ Building, learning and exploring technology one project at a time.
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📚 OurBCA</h3>
+
+A student-focused platform providing BCA academic resources and learning materials.
+
+**What it offers**
+- BCA study resources
+- Academic learning materials
+- Student-focused platform
 
 <a href="https://ourbca.vercel.app/">
-<img src="https://img.shields.io/badge/OurBCA-Visit%20Platform-173B57?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_OURBCA-173B57?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-### 📚 OurBCA
+</td>
+<td width="50%" valign="top">
 
-A platform built to help BCA students access academic resources and learning materials.
+<h3>🎓 BCA Nepal</h3>
 
-<a href="https://ourbca.vercel.app/">🌐 Explore OurBCA</a>
+An educational content platform helping BCA students learn and prepare for their academic journey.
 
-<br/><br/>
+**What it offers**
+- BCA tutorials
+- Programming lessons
+- Academic videos
 
 <a href="https://youtube.com/@bcanepall">
-<img src="https://img.shields.io/badge/BCA%20Nepal-Visit%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+<img src="https://img.shields.io/badge/WATCH_ON_YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 
-### 🎓 BCA Nepal
-
-An educational YouTube channel sharing BCA learning resources, programming tutorials and academic content for students.
-
-<a href="https://youtube.com/@bcanepall">▶ Visit BCA Nepal on YouTube</a>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -91,9 +102,9 @@ An educational YouTube channel sharing BCA learning resources, programming tutor
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RupeshAdhikari219&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RupeshAdhikari219&layout=compact&theme=tokyonight&hide_border=true" />
+
+
 
 <br/>
 
