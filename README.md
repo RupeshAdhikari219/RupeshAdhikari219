@@ -104,3 +104,13 @@ Educational videos, programming tutorials and academic resources for BCA student
 
 ---
 
+
+<div align="center">
+
+### Thanks for visiting my profile! ⭐
+
+**Keep Learning · Keep Building · Keep Growing**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:173B57,50:3977A8,100:7BC6E8&height=100&section=footer" width="100%" />
+
+</div>
